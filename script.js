@@ -678,7 +678,8 @@ let h = `<div id="cartModal" onclick="if(event.target===this)this.remove()" styl
   document.body.insertAdjacentHTML('beforeend', h);
 
   let cm=document.querySelector('#cartModal > div'); if(cm) cm.scrollTop=cm.scrollHeight;
-  
+  if(cm)cm.style.overscrollBehavior='contain';
+document.documentElement.style.overscrollBehavior='none';
   
 };
 
