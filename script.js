@@ -676,7 +676,7 @@ let h = `<div id="cartModal" onclick="if(event.target===this)this.remove()" styl
   }
   h += `</div></div>`;
   document.body.insertAdjacentHTML('beforeend', h);
-
+alert('nayi file');
   let cm=document.querySelector('#cartModal > div'); if(cm) cm.scrollTop=cm.scrollHeight;
 setInterval(()=>{let m=document.getElementById('cartModal');document.documentElement.style.overscrollBehavior=m?'none':'';document.body.style.overscrollBehavior=m?'none':'';let d=m&&m.querySelector('div');if(d)d.style.overscrollBehavior='contain';},300);
 };
