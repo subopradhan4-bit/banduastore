@@ -678,7 +678,7 @@ let h = `<div id="cartModal" onclick="if(event.target===this)this.remove()" styl
   document.body.insertAdjacentHTML('beforeend', h);
 
   let cm=document.querySelector('#cartModal > div'); if(cm) cm.scrollTop=cm.scrollHeight;
-let sy=0;document.addEventListener('touchstart',e=>{sy=e.touches[0].clientY;},{passive:true});document.addEventListener('touchmove',e=>{let m=document.getElementById('cartModal');if(!m)return;let d=m.querySelector('div');if(d&&d.scrollTop<=0&&e.touches[0].clientY>sy)e.preventDefault();},{passive:false});
+setInterval(()=>{let m=document.getElementById('cartModal');document.body.style.position=m?'fixed':'';document.body.style.width=m?'100%':'';document.documentElement.style.overscrollBehavior=m?'none':'';},300);
 };
 
 window.MY_WHATSAPP = window.MY_WHATSAPP || "8618265898";
